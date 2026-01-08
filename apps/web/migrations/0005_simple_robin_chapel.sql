@@ -1,0 +1,1 @@
+ALTER TABLE "dark_ai_chat_messages" ADD COLUMN "tool_call_id" text;
